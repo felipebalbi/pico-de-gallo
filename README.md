@@ -10,6 +10,8 @@
 
 # Pico de Gallo
 
+<img src="./docs/pdg.jpeg" alt="Pico de Gallo USB bridge next to a bowl of pico de gallo" width="640">
+
 A USB bridge that turns a [Raspberry Pi Pico 2](https://www.raspberrypi.com/products/raspberry-pi-pico-2/)
 into a host-accessible I²C, SPI, UART, GPIO, PWM, ADC, and 1-Wire interface. Write and test
 embedded Rust drivers on your development machine without cross-compiling
